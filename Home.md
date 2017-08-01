@@ -1,1 +1,1 @@
-Wiki-Page removed because it was too big of an overhead.
+Wiki-Page removed because it was too big of an overhead to keep in sync.
